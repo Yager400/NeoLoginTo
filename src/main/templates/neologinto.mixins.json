@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.github.yager400.neologinto.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["LoggedFromAnotherLocationEvent","PreLoginPacketMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

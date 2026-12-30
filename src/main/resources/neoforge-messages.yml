@@ -1,0 +1,98 @@
+messages-version: "2"
+
+# Placeholders
+# In some messages, you can use placeholders such as %placeholder%.
+# LoginTo will replace them with their corresponding values.
+
+register:
+  # This player is already registered
+  already-registered: "<red>You are already registered!"
+  # This player's password does not contain the required characters (Placeholder: %characters%)
+  no-required-character-error: "<red>Your password must contain these characters: %characters%."
+  # The password is too short or too long (Placeholder: %min_length%, %max_length%)
+  password-length-error: "<red>Your password must be between %min_length% and %max_length% characters long."
+  # The second password does not match the first one
+  password-confirmation-mismatch: "<red>The passwords do not match!"
+  # This password is too simple
+  password-is-too-simple: "<red>This password is too simple, chose another one."
+
+  # Prompt shown when the player joins the server for the first time
+  register-prompt: "<dark_aqua>Welcome! Use /register <password> <confirm_password> to register."
+  # Prompt shown when the player joins the server for the first time and the password must contain
+  # specific required characters (Placeholder: %characters%)
+  register-prompt-require-characters: "<dark_aqua>Welcome! Use /register <password> <confirm_password> to register. Make sure to include one of these characters: %characters%."
+  # The registration was completed successfully
+  registration-success: "<green>Registration completed successfully! Have fun on the server."
+
+login:
+  # This player is not registered
+  not-registered: "<red>You are not registered yet!"
+  # This player is already logged in
+  already-logged-in: "<red>You are already logged in."
+  # The password is incorrect
+  wrong-password: "<red>Incorrect password."
+
+  # Prompt shown when the player joins the server
+  login-prompt: "<dark_aqua>Please use /login <password> to authenticate."
+  # The login was completed successfully
+  login-success: "<green>Logged in successful! Welcome back."
+
+unregister:
+  # This player does not exist
+  invalid-player: "<red>That player does not exist."
+  # Sent to the admin when they try to unregister themselves
+  cannot-unregister-yourself: "<red>You cannot unregister yourself!"
+
+  # Unregistration was completed successfully
+  # User's point of view
+  unregister-success: "<red>Your account was deleted by an administrator. Please rejoin to create a new one."
+  # Admin's point of view
+  admin-unregister-success: "<green>Account unregistered successfully."
+
+changepassword:
+  # The entered OTP code is incorrect
+  wrong-otp-code: "<red>The OTP code is incorrect."
+  # This player is not registered
+  not-registered: "<red>You are not registered yet!"
+  # The new password does not contain the required characters (Placeholder: %characters%)
+  no-required-character-error: "<red>Your password must contain these characters: %characters%."
+  # The new password is too short or too long (Placeholder: %min_length%, %max_length%)
+  password-length-error: "<red>Your password must be between %min_length% and %max_length% characters long."
+  # This password is too simple
+  password-is-too-simple: "<red>This password is too simple, chose another one."
+  # The player didn't generate any otp token
+  no-otp-code-found: "<red>Your account does not have an otp code saved, generate one by doing <green>/otp"
+  legacy:
+    wrong-old-password: "<red>The old password is incorrect!"
+
+  # The password was changed successfully
+  password-changed: "<green>Your password has been changed. Please rejoin and log in again."
+
+otp:
+  # An OTP code has already been created for this user
+  otp-already-created: "<red>You can only create one OTP token per account, ask an admin for the account unregistration."
+  # Warning shown to the player before sending them the url
+  # for the QR code
+  otp-alert-url: "<bold><gold>WARNING:</gold></bold><red>This feature allows you to change your password during login. \nYou will receive a clickable URL containing a QR code to scan with your authenticator app (e.g. Google Authenticator). \nThe url contains your secret authentication key. Never share it with anyone! \nMake sure that you are not screen sharing. \nIf it is safe to proceed, type <green>/otp</green> again to generate your code."
+  # Message sent to the player when they must click on the
+  # provided qrcode link to scan it with their authenticator
+  # Placeholder: %otp_url% -> Place the generated URL in the message
+  otp-send-url: "<green>Click the url for opening the qrcode in your browser:<gold> %otp_url% \n<green>---------"
+
+sessions:
+  # This player logged from the same ip in a short amount of time.
+  logged-in-with-session: "<green>Auto logged from the old session! Welcome back."
+
+# Messages sent during the login phase
+during-login:
+  # The player executed a command before logging in
+  execute-command-pre-login: "<red>Please authenticate yourself before using commands."
+  # The player did not complete the login in time
+  kicked-for-long-waiting: "<red>Authentication timed out. Please rejoin and try again."
+  # The player entered the wrong password too many times
+  kicked-for-failing-the-login: "<red>Too many failed login attempts. Please rejoin and try again."
+  # The player is trying to join, but another account with the same
+  # name is already online on the server
+  another-player-with-same-name: "<red>Another player with your name is already online on this server."
+  # The player tries to chat before logging in
+  chatting-before-login: "<red>You must log in before you can use the chat."
